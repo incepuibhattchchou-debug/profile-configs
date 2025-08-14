@@ -1,0 +1,105 @@
+# Configuration for the 'Your Personal Career Assistant' UI
+
+# Defines the main categories a user can select from.
+user_categories:
+  - name: School Student
+    value: school
+    # Nested options for school students.
+    classes:
+      - name: Class IX
+        value: 'IX'
+        subjects:
+          - 'Mathematics'
+          - 'Science (Physics, Chemistry, Biology)'
+          - 'Social Science'
+          - 'English'
+          - 'Hindi/Other Language'
+      - name: Class X
+        value: 'X'
+        subjects:
+          - 'Mathematics'
+          - 'Science (Physics, Chemistry, Biology)'
+          - 'Social Science'
+          - 'English'
+          - 'Hindi/Other Language'
+      - name: Class XI
+        value: 'XI'
+        subjects:
+          - 'Physics'
+          - 'Chemistry'
+          - 'Mathematics'
+          - 'Biology'
+          - 'Computer Science'
+          - 'English'
+          - 'Accountancy'
+          - 'Business Studies'
+          - 'Economics'
+          - 'History'
+          - 'Political Science'
+      - name: Class XII
+        value: 'XII'
+        subjects:
+          - 'Physics'
+          - 'Chemistry'
+          - 'Mathematics'
+          - 'Biology'
+          - 'Computer Science'
+          - 'English'
+          - 'Accountancy'
+          - 'Business Studies'
+          - 'Economics'
+          - 'History'
+          - 'Political Science'
+
+  - name: College/University Goer
+    value: college
+    # Nested options for college/university students based on their stream.
+    streams:
+      - name: Arts
+        value: arts
+        subjects:
+          - 'History'
+          - 'Political Science'
+          - 'Sociology'
+          - 'Economics'
+          - 'Psychology'
+          - 'Literature'
+      - name: Science
+        value: science
+        subjects:
+          - 'Physics'
+          - 'Chemistry'
+          - 'Mathematics'
+          - 'Botany'
+          - 'Zoology'
+          - 'Computer Science'
+      - name: Commerce
+        value: commerce
+        subjects:
+          - 'Accountancy'
+          - 'Business Studies'
+          - 'Economics'
+          - 'Taxation'
+          - 'Corporate Law'
+      - name: Engineering
+        value: engineering
+        subjects:
+          - 'Data Structures & Algorithms'
+          - 'Database Management'
+          - 'Operating Systems'
+          - 'Computer Networks'
+          - 'AI/ML'
+          - 'Web Development'
+      - name: Medical
+        value: medical
+        subjects:
+          - 'Anatomy'
+          - 'Physiology'
+          - 'Biochemistry'
+          - 'Pharmacology'
+          - 'Pathology'
+
+  - name: Mid-career Professional
+    value: professional
+    # This category uses free-text inputs, so no predefined options are listed.
+    # The fields would be 'industry-domain' and 'professional-subjects'.
